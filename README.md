@@ -4,7 +4,7 @@
 
 # SiliconeMetal4
 
-> **Status:** Work in progress — this mod is currently under active development.  
+> **Status:** Work in progress — this mod is currently under active development.  V 1.0.0 is out now
 > **Compatibility:** Minecraft **26.3** (Fabric, Client-Side) • **Apple Silicon M1–M6** *(Advised: **M2–M4**)*
 
 **SiliconeMetal4** brings a native Apple Silicon **Metal & Metal 4** rendering backend, live macOS Quality-of-Service (QoS) CPU core scheduling, a custom **Aqua Blue / Light Green** tabbed Video Settings menu, Built-In Fullbright, and Handheld Dynamic Lights to Minecraft 26.3.
