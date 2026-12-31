@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "m3metal4",
+  "version": "1.0.0",
+  "name": "SiliconeMetal4",
+  "description": "Native Apple Silicon Metal & Metal 4 rendering engine for Minecraft 26.3.\nCompatible with Apple Silicon M1\u2013M6 (Advised to use M2\u2013M4).\n\nTested on: MacBook Air 13-inch (M3, 2024) \u2014 Apple M3 (4P + 4E CPU, 10-Core GPU, 16GB Unified Memory, macOS 26.7.4)\nBenchmarks (32 Chunks):\n\u2022 Balanced \u2014 All 8 Cores (4P + 4E) (Default / Recommended \u2014 2,000+ FPS): Cooler laptop, less power drain, and highest overall FPS.\n\u2022 4 Performance Cores (1,244 FPS): Locks threads to P-cores for maximum priority.\n\u2022 4 Efficiency Cores (527 FPS): Best when traveling or if you forgot your charger.\n\nFeatures: Aqua Blue / Light Green Video Settings, Built-In Fullbright, Handheld Dynamic Lights (Main/Offhand), and Built-In Silicone Shaders (all OFF by default).\nBottom-Right Stats Panel: Customize via Mods -> SiliconeMetal4 -> Configure -> HUD & Telemetry.\nStatus: Work in progress \u2014 this mod is currently not finished.",
+  "license": [
+    "Apache-2.0"
+  ],
+  "authors": [
+    "Noah Dunnagan"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.m3metal4.M3Metal4"
+    ],
+    "modmenu": [
+      "com.m3metal4.config.M3Metal4ModMenu"
+    ]
+  },
+  "mixins": [
+    "m3metal4.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "breaks": {
+    "sodium": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/fpshud-0.3.0-alpha.2.jar"
+    }
+  ],
+  "icon": "assets/m3metal4/icon.png"
+}
